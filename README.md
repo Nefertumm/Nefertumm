@@ -8,11 +8,11 @@
 
 
 - 🧑🏼 My IRL name is Angelo.
-- ⭐️ I'm 28 years old. (April, 10th).
+- ⭐️ I'm 29 years old. (April, 10th).
 - 🧬 I'm studying Bioengineering - Informatical Engineering - Data processing and Exploitation.
 - 👾 I love development and games.
 - 🔭 I’m currently working on [AzerothCore](https://github.com/azerothcore)
-- 🌱 I’m currently learning **Python** - **Vue.js**
+- 🌱 I’m currently learning **Golang**, still learning **Python** and neat stuff in **C++**
 - 📫 How to reach me **nefertum.dev@protonmail.com**
 
 
